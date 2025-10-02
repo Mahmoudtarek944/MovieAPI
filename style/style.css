@@ -1,0 +1,29 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  overflow-x: hidden;
+}
+.contactText:hover {
+  color: gray !important;
+}
+.myUl {
+  margin: 0 !important;
+  margin-left: auto !important ;
+}
+.myImg,
+.cardText,
+.contactText {
+  transition: 0.3s;
+}
+.myImg:hover {
+  transform: scale(1.09, 1.09);
+}
+.myCard:hover .cardText {
+  transform: translateY(0.8em);
+}
+.myCard {
+  overflow: hidden;
+}
